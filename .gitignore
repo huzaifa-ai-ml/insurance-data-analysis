@@ -1,0 +1,50 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+.github/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Generated outputs
+outputs/
+artifacts/
+
+# Google Colab
+drive/
+
+# Generated model artifacts (not currently required)
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
